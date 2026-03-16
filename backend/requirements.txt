@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+sqlmodel
+asyncpg
+psycopg2-binary
+google-genai
+python-dotenv
+langgraph
+langchain-google-genai
+langchain-community
+langchain-core
+
+# Context Ingestion
+pypdf
+beautifulsoup4
+requests
+youtube-transcript-api
+python-multipart
+
+# Vector Search
+pgvector

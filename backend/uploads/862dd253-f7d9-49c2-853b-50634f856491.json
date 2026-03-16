@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "sticky_56d585ae",
+      "type": "sticky",
+      "position": {
+        "x": 80,
+        "y": 240
+      },
+      "data": {
+        "content": "Do u see this ?",
+        "color": "#fbbf24"
+      },
+      "style": {
+        "width": 200,
+        "height": 200
+      },
+      "width": 200,
+      "height": 200,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 80,
+        "y": 240
+      },
+      "dragging": false
+    },
+    {
+      "id": "webFrame_4d79c1a2",
+      "type": "webFrame",
+      "position": {
+        "x": 75,
+        "y": 75
+      },
+      "data": {
+        "url": "https://www.superblue.team/",
+        "originalUrl": "https://www.superblue.team/",
+        "title": "superblue.team",
+        "status": "loaded",
+        "width": 1920,
+        "height": 1080,
+        "isInteractive": true,
+        "createdAt": "2025-12-13T10:58:44.727Z",
+        "urlDocId": "ec220228-0e53-425d-b3d3-aac19694d3b5",
+        "indexed": false,
+        "indexingStatus": "error",
+        "chunkCount": 0
+      },
+      "style": {
+        "width": 200,
+        "height": 80
+      },
+      "selected": true,
+      "width": 200,
+      "height": 80,
+      "positionAbsolute": {
+        "x": 75,
+        "y": 75
+      },
+      "dragging": false
+    }
+  ],
+  "edges": [],
+  "viewport": {
+    "x": 67.4328210449437,
+    "y": 253.07112311302092,
+    "zoom": 0.3680750602499506
+  },
+  "metadata": {
+    "exportedAt": "2025-12-13T11:00:12.646Z",
+    "version": "1.0"
+  }
+}
